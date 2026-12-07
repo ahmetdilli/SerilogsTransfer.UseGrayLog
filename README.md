@@ -11,6 +11,7 @@ Uygulama logları aynı anda:
 
 gönderir. Graylog, Docker üzerinde çalıştırılır ve uygulama tarafından gönderilen loglar Graylog dashboard üzerinden görüntülenir.
 
+
 ## Kullanılan Teknolojiler
 
 - .NET 9
