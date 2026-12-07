@@ -1,0 +1,24 @@
+@SerilogsTransfer.UseGrayLog.API_HostAddress = http://localhost:5220/api/products
+
+GET {{SerilogsTransfer.UseGrayLog.API_HostAddress}}/all/
+Accept: application/json
+
+###
+
+GET {{SerilogsTransfer.UseGrayLog.API_HostAddress}}/error/
+Accept: application/json
+
+###
+
+POST {{SerilogsTransfer.UseGrayLog.API_HostAddress}}/add/
+Content-Type: application/json
+Accept: application/json
+
+{
+  "productName": "denemee",
+  "price": 1,
+  "stock": 1
+}
+
+###
+
